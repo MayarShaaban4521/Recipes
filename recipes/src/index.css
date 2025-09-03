@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap');
+
+
+
+body{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    background-color: #F4F2EE;
+}
+
+.loader {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  border: 10px solid;
+  box-sizing: border-box;
+  animation: animloader 1s linear infinite alternate;
+}
+@keyframes animloader {
+  0% {
+    border-color: rgb(235, 158, 4) rgba(255, 255, 255, 0) rgba(255, 255, 255, 0) rgba(255, 255, 255, 0);
+  }
+  33% {
+    border-color: rgb(235, 158, 4) rgb(235, 158, 4) rgba(255, 255, 255, 0) rgba(255, 255, 255, 0);
+  }
+  66% {
+    border-color: rgb(235, 158, 4) rgb(235, 158, 4) rgb(235, 158, 4) rgba(255, 255, 255, 0);
+  }
+  100% {
+    border-color: rgb(235, 158, 4) rgb(235, 158, 4) rgb(235, 158, 4) rgb(235, 158, 4);
+  }
+} 
